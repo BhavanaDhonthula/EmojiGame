@@ -1,0 +1,20 @@
+/* Write your code here. */
+.emoji-card {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff50;
+  padding: 25px;
+  margin: 15px;
+  border-radius: 10px;
+  height: 190px;
+  cursor: pointer;
+  width: 190px;
+  border: 2px solid #ffffff60;
+}
+
+.emoji-img {
+  height: 80px;
+  width: 80px;
+}

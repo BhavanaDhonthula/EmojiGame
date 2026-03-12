@@ -1,0 +1,32 @@
+/* Write your code here. */
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.navbar-container {
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #9796f090;
+  color: white;
+  font-weight: 600;
+  font-family: 'Roboto';
+}
+
+.emoji-game-logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.scrore-container {
+  display: flex;
+
+  align-items: center;
+}
+
+.score {
+  margin-right: 20px;
+}
